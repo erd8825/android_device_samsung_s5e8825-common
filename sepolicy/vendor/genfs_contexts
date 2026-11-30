@@ -35,6 +35,7 @@ genfscon sysfs /module/scsc_bt/parameters/bluetooth_address                     
 
 # Camera
 genfscon sysfs /devices/virtual/camera/front/front_camfw                                                                                    u:object_r:sysfs_camera:s0
+genfscon sysfs /devices/virtual/camera/front/front_camtype                                                                                  u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/virtual/camera/front/front_mtf_exif                                                                                 u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/virtual/camera/front/front_sensorid_exif                                                                            u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/virtual/camera/ois/ois_exif                                                                                         u:object_r:sysfs_camera:s0
@@ -42,7 +43,9 @@ genfscon sysfs /devices/virtual/camera/rear/rear_mtf_exif                       
 genfscon sysfs /devices/virtual/camera/rear/rear_sensorid_exif                                                                              u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/virtual/camera/rear/rear2_sensorid_exif                                                                             u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/virtual/camera/rear/rear3_sensorid_exif                                                                             u:object_r:sysfs_camera:s0
+genfscon sysfs /devices/virtual/camera/rear/rear3_camtype                                                                                   u:object_r:sysfs_camera:s0
 genfscon sysfs /devices/virtual/camera/rear/rear_camfw                                                                                      u:object_r:sysfs_camera:s0
+genfscon sysfs /devices/virtual/camera/rear/rear_camtype                                                                                    u:object_r:sysfs_camera:s0
 
 # Camera - Writable
 genfscon sysfs /devices/virtual/camera/flash/rear_flash                                                                                     u:object_r:sysfs_camera_writable:s0

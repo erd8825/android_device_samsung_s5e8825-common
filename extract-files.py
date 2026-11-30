@@ -26,8 +26,6 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
-    # Camera - Dependecies
-    'vendor/lib64/libsensorlistener.so': blob_fixup().add_needed('libsensorndkbridge_shim.samsung.so'),
     # GNSS
     'vendor/bin/hw/gpsd': blob_fixup()
         .patch_file('scripts/blob-patches/gpsd.py', need_tmp_dir=False)

@@ -81,6 +81,15 @@ PRODUCT_PACKAGES += bt_did.slsi.conf
 PRODUCT_BRAND := samsung
 PRODUCT_MANUFACTURER := samsung
 
+# Camera
+PRODUCT_PACKAGES += camera.erd8825
+
+$(call soong_config_set,exynos_camera,target_soc_base,s5e8825)
+$(call soong_config_set,exynos_camera,secure_camera_rotation,0)
+$(call soong_config_set_bool,exynos_camera,use_camera_s5e8825_meta,true)
+$(call soong_config_set_bool,exynos_camera,uses_slsi_plugin,true)
+$(call soong_config_set_bool,exynos_camera,uses_slsi_vendor_tags,true)
+
 # Camera - Provider
 PRODUCT_PACKAGES += android.hardware.camera.provider-service.samsung
 
@@ -251,6 +260,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/samsung \
     hardware/samsung_slsi/libbt \
     hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib \
+    hardware/samsung_slsi-linaro/camera/N23 \
     hardware/samsung_slsi-linaro/exynos/gralloc/gralloc4 \
     hardware/samsung_slsi-linaro/exynos/libaudio/audiohal_comv1 \
     hardware/samsung_slsi-linaro/exynos/libaudio/audiohal_comv1/proxy
